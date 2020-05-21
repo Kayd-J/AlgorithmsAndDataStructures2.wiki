@@ -1,4 +1,4 @@
-#Actividades por clase
+# Actividades por clase
 Δ donde termina la materia vista en un dia
 ### Titulo general
 #### subtitulo
