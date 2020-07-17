@@ -23,3 +23,13 @@ Identifica informacion redundancia por estadistica. No hay perdida de informacio
   2. Se ordenan en una lista en su posibilidad de aparecer en una lista (de menor a mayor)
   3. Se selecciona 2 nodos (L y R) desde la lista de menor probabilidad
   4. 
+
+
+* LZ77
+  1. developed by Abraham (L)emple y Jacob (Z)iv in 19(77)
+  2. El principio de este metodo es usar parte de la entrada como diccionario
+  3. El encoder mantiene un string intermedio o buffer llamada Window y mueve la data entrada de derecha a izq.
+  4. Se aplica en el GZIP
+como funciona:
+Cada iteracion va a devolver un conjunto (p,n,c) p la cantidad de espacios que debe desplazarse hacia atras para encontrar el longuest match que empieza el diccionario, relativo al cursor. N es el tamaño del match mas largo. C es el siguiente caracter
+
